@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>GG Minis · Melhorias: Ações e Álbuns</title>
+<style>
+:root{--r:#c0141d;--d:#140a0b;--c:#211213;--l:#3a2224;--t:#f4ece8;--m:#b9a9a4;--ok:#2e9e5b;--go:#e8a317;--bl:#4a90d9}
+*{box-sizing:border-box}body{margin:0;background:var(--d);color:var(--t);font:16px/1.5 system-ui,Segoe UI,Arial,sans-serif}
+header{padding:40px 20px 28px;text-align:center;background:linear-gradient(135deg,#5a0a10,#140a0b)}
+h1{margin:0;font-size:clamp(26px,5vw,40px);font-style:italic}header p{max-width:680px;margin:10px auto 0;color:var(--m)}
+main{max-width:980px;margin:auto;padding:8px 16px 60px}
+h2{margin:38px 0 6px;font-size:23px;border-left:5px solid var(--r);padding-left:10px}
+.sub{color:var(--m);margin:0 0 14px}
+.box{background:var(--c);border:1px solid var(--l);border-radius:12px;padding:14px 16px;margin:12px 0}
+.box h3{margin:0 0 6px;font-size:16px}.box ul{margin:6px 0 0;padding-left:20px}.box li{margin:3px 0}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0}
+.flow span{background:var(--c);border:1px solid var(--l);border-radius:99px;padding:5px 12px;font-size:14px}
+.flow i{color:var(--r);font-style:normal;font-weight:800}
+.item{display:grid;grid-template-columns:48px 1fr;gap:12px;background:var(--c);border:1px solid var(--l);border-radius:12px;padding:14px;margin:10px 0}
+.id{width:48px;height:48px;border-radius:10px;background:var(--r);display:grid;place-items:center;font-weight:800}
+.item h3{margin:0 0 4px;font-size:17px}.item p{margin:3px 0;color:var(--m);font-size:15px}.item b{color:var(--t)}
+.tags{margin-top:6px;display:flex;gap:6px;flex-wrap:wrap}
+.tag{font-size:12px;font-weight:700;padding:2px 9px;border-radius:99px;background:var(--l)}
+.tag.p{background:var(--ok)}.tag.m{background:var(--go);color:#222}.tag.g{background:var(--r)}.tag.n{background:var(--bl)}
+.warn{border-color:var(--go);background:#2a1d08}
+.dec{background:#10202e;border:1px solid var(--bl);border-radius:12px;padding:14px 18px}
+.dec ol{margin:6px 0 0;padding-left:20px}.dec li{margin:8px 0}.dec em{color:var(--m);font-style:normal}
+.fase{display:flex;gap:12px;background:var(--c);border:1px solid var(--l);border-radius:12px;padding:12px 14px;margin:8px 0}
+.fase .n{flex:0 0 34px;height:34px;border-radius:50%;background:var(--r);display:grid;place-items:center;font-weight:800}
+.fase span{color:var(--m);font-size:15px;display:block}
+footer{text-align:center;color:var(--m);font-size:13px;padding:20px}
+@media print{body{background:#fff;color:#000}.box,.item,.fase{border-color:#999;background:#fff}.id,.n{background:#c0141d;color:#fff}p,.sub,span{color:#333!important}}
+</style></head><body>
+<header><h1>MELHORIAS · AÇÕES E ÁLBUNS</h1>
+<p>Proposta para fechar o ciclo: escolher a mini, tirar do estoque, vender, encerrar e gerar o pedido, sem conta manual.</p></header>
+<main>
+
+<div class="box"><h3>Por que fazer</h3><ul>
+<li><b>Estoque sempre certo:</b> a mini que está numa Ação ou Álbum sai do estoque na hora.</li>
+<li><b>Menos trabalho manual:</b> o pedido do ganhador e o do cliente do álbum nascem sozinhos.</li>
+<li><b>Dinheiro claro:</b> cada Ação e Álbum mostra quanto foi vendido, recebido e pendente.</li>
+</ul></div>
+
+<h2>1. Ações</h2>
+<p class="sub">Hoje: o sistema sorteia, aceita até 5 prêmios e o ganhador escolhe a mini. O sorteio passa a ser feito fora e o resto fica automático.</p>
+<div class="flow"><span>Escolher minis</span><i>→</i><span>Vender números</span><i>→</i><span>Informar número sorteado</span><i>→</i><span>Achar o cliente</span><i>→</i><span>Ganhador escolhe a mini</span><i>→</i><span>Pedido gerado</span></div>
+
+<div class="item"><div class="id">A1</div><div><h3>Vários números para o mesmo cliente</h3>
+<p>Selecionar vários números de uma vez e mostrar o total a pagar e o que já foi pago.</p>
+<div class="tags"><span class="tag p">Pequeno</span></div></div></div>
+
+<div class="item"><div class="id">A2</div><div><h3>Escolher as minis da Ação, com quantidade</h3>
+<p>Ao escolher a mini, informar quantas unidades entram. <b>Máximo = estoque disponível.</b></p>
+<p>Ex.: 2 minis XPTO na Ação, só dá para escolher até o que tem no estoque.</p>
+<div class="tags"><span class="tag m">Médio</span></div></div></div>
+
+<div class="item"><div class="id">A3</div><div><h3>Reserva no estoque</h3>
+<p>A quantidade escolhida <b>sai do estoque</b> na hora (fica reservada para a Ação). Se tirar a mini da Ação ou cancelar, <b>volta</b>.</p>
+<div class="tags"><span class="tag m">Médio</span><span class="tag n">Base das outras</span></div></div></div>
+
+<div class="item"><div class="id">A4</div><div><h3>Encerrar informando o número sorteado</h3>
+<p>O sorteio é feito fora da plataforma. No sistema, só se informa o número. Fica registrado quando foi informado.</p>
+<div class="tags"><span class="tag p">Pequeno</span></div></div></div>
+
+<div class="item"><div class="id">A5</div><div><h3>Descobrir o ganhador</h3>
+<p>Ao informar o número, o sistema mostra qual cliente comprou aquele número.</p>
+<div class="tags"><span class="tag p">Pequeno</span></div></div></div>
+
+<div class="item"><div class="id">A6</div><div><h3>Ganhador escolhe a mini</h3>
+<p>Abre uma janela com as minis disponíveis na Ação. Escolhida a mini, o sistema confirma o ganhador.</p>
+<div class="tags"><span class="tag p">Pequeno</span></div></div></div>
+
+<div class="item"><div class="id">A7</div><div><h3>Gerar o pedido do ganhador</h3>
+<p>Pedido com o cliente e a mini escolhida, valor R$ 0,00 (é prêmio). As minis que sobraram <b>voltam ao estoque</b>.</p>
+<div class="tags"><span class="tag m">Médio</span></div></div></div>
+
+<div class="item warn"><div class="id">!</div><div><h3>Cuidado: não baixar o estoque duas vezes</h3>
+<p>A mini já saiu do estoque ao entrar na Ação (A3). Ao gerar o pedido, ele <b>não pode baixar de novo</b>. Vale a mesma regra no Álbum.</p></div></div>
+
+<h2>2. Álbuns</h2>
+<p class="sub">Hoje: o Álbum aceita vários clientes por mini, limitado ao estoque, cada um com o seu pagamento. Falta fechar e gerar o pedido.</p>
+<div class="flow"><span>Escolher mini e quantidade</span><i>→</i><span>Ligar aos clientes</span><i>→</i><span>Marcar brinde</span><i>→</i><span>Gerar pedidos</span><i>→</i><span>Fechar o álbum</span></div>
+
+<div class="item"><div class="id">B1</div><div><h3>Quantidade ao escolher a mini</h3>
+<p>Campo de quantidade com valor padrão <b>1</b>. Uma dica ao passar o mouse mostra o <b>máximo do estoque</b>, e o sistema não deixa passar dele.</p>
+<div class="tags"><span class="tag p">Pequeno</span></div></div></div>
+
+<div class="item"><div class="id">B2</div><div><h3>Quantidade sai do estoque</h3>
+<p>Ao escolher a mini para o Álbum, a quantidade informada sai do estoque. Se remover, volta. É a mesma regra da A3.</p>
+<div class="tags"><span class="tag m">Médio</span><span class="tag n">Base das outras</span></div></div></div>
+
+<div class="item"><div class="id">B3</div><div><h3>Marcar item como brinde</h3>
+<p>Caixa "Brinde" em cada item. Brinde vale <b>R$ 0,00</b> e não entra no valor a cobrar.</p>
+<div class="tags"><span class="tag p">Pequeno</span></div></div></div>
+
+<div class="item"><div class="id">B4</div><div><h3>Status do Álbum e botão Fechar</h3>
+<p>Status: <b>Aberto → Fechado</b>. O botão Fechar confere se cada cliente pagou e <b>soma o valor recebido no valor do Álbum</b>: total, recebido e pendente.</p>
+<p>Se houver pendência, avisa e pede confirmação. Álbum fechado não aceita mudança (dá para reabrir).</p>
+<div class="tags"><span class="tag m">Médio</span></div></div></div>
+
+<div class="item"><div class="id">B5</div><div><h3>Botão "Gerar pedidos do Álbum"</h3>
+<p>Passa por todos os itens que têm cliente e decide por cliente:</p>
+<ul style="margin:4px 0 0;padding-left:20px;color:var(--m);font-size:15px">
+<li><b>Sem pedido:</b> cria um pedido novo.</li>
+<li><b>Pedido em aberto:</b> junta a mini ao mesmo pedido.</li>
+<li><b>Pedido já pago:</b> cria um novo pedido para o cliente.</li>
+</ul>
+<p>Item sem cliente fica de fora e o sistema avisa. Apertar duas vezes não duplica: o item marcado já está num pedido.</p>
+<div class="tags"><span class="tag g">Grande</span></div></div></div>
+
+<h2>3. Regras que valem para os dois</h2>
+<div class="box"><ul>
+<li><b>Reserva de estoque:</b> escolheu, saiu do estoque. Removeu ou cancelou, voltou.</li>
+<li><b>Baixa única:</b> o pedido gerado não baixa o estoque de novo.</li>
+<li><b>Quantidade máxima:</b> nunca acima do que há no estoque.</li>
+<li><b>Histórico:</b> tudo fica registrado (quem fez, quando), para tirar dúvida depois.</li>
+</ul></div>
+
+<h2>4. Ordem sugerida</h2>
+<div class="fase"><div class="n">1</div><div><b>Reserva de estoque (A2, A3, B1, B2)</b><span>É a base: as duas telas dependem dela. Já está em andamento.</span></div></div>
+<div class="fase"><div class="n">2</div><div><b>Álbum completo (B3, B4, B5)</b><span>Já tem boa parte pronta. Entrega valor rápido.</span></div></div>
+<div class="fase"><div class="n">3</div><div><b>Ação completa (A1, A4 a A7)</b><span>Muda o jeito de sortear, então vem depois de testar o resto.</span></div></div>
+<p class="sub" style="margin-top:8px">Tamanhos (Pequeno, Médio, Grande) são estimativas iniciais, para dar ideia de esforço.</p>
+
+<h2>5. Precisamos decidir</h2>
+<div class="dec"><ol>
+<li><b>Quantidade numa Ação:</b> se entram 2 minis XPTO, são 2 prêmios (dois ganhadores) ou 1 prêmio com 2 opções?<br><em>Sugestão: cada mini escolhida é um prêmio; o ganhador leva 1 e o resto volta ao estoque.</em></li>
+<li><b>Número sorteado sem dono ou não pago:</b> o que fazer?<br><em>Sugestão: avisar e pedir um novo número, sem perder o registro.</em></li>
+<li><b>Limite de 5 prêmios por Ação:</b> manter ou liberar?</li>
+<li><b>"Pedido em aberto" no Álbum:</b> qual status conta?<br><em>Sugestão: qualquer pedido ainda não pago (Novo ou Notificado).</em></li>
+<li><b>Fechar o Álbum com cliente pendente:</b> pode?<br><em>Sugestão: pode, com aviso e confirmação.</em></li>
+<li><b>Quem tem permissão</b> de fechar, reabrir e informar o número sorteado?</li>
+</ol></div>
+
+</main>
+<footer>GG Minis · Documento de proposta, nada foi alterado no sistema ainda</footer>
+</body></html>
